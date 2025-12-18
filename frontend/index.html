@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Audio Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>🎧 Live Audio Visualizer</h1>
+      <p>Real-time audio streaming & transcription using WebSockets</p>
+    </header>
+
+    <section class="visual-card">
+      <canvas id="visualizer"></canvas>
+      <div class="status" id="status">Microphone inactive</div>
+      <button id="startBtn">Start Microphone</button>
+    </section>
+
+    <section class="transcription-card">
+      <h2>Live Transcription</h2>
+      <pre id="transcription">Waiting for input...</pre>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
